@@ -1,4 +1,4 @@
 Welcome to the Lexical-availability wiki!
 
 
-### Índice
+### Descripción del problema
